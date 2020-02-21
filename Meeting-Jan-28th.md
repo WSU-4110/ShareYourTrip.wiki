@@ -1,1 +1,3 @@
-## met Jan 28
+*  prioritized features for our project 
+*  Discussed sprint planning 
+*  Discussed who is interested in which particular feature.
