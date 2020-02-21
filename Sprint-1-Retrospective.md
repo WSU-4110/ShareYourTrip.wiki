@@ -1,4 +1,4 @@
-retrospective meeting held to discuss progress, issues task completion, and etc for sprint1
+retrospective meeting held to discuss progress, issues task completion, and etc for sprint 1
 
 ## what went well
 * Sprint 1 feature are nearly completed
@@ -14,4 +14,4 @@ retrospective meeting held to discuss progress, issues task completion, and etc 
 
 
 
-`In overall sprint1 went well and we will work harder for next sprints `
+`In overall sprint 1 went well and we will work harder for next sprints `
