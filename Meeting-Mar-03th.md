@@ -1,0 +1,2 @@
+Since it was the last class before spring break and we had assignment after spring break( design pattern) we talked about who wants to work at which design pattern for which part of the project.
+Also we talked about how the project is progressing and how much work do we have to do for this sprint.
