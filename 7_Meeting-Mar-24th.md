@@ -1,1 +1,2 @@
-dg
+* We did presentation(Demo 2)
+*  we talked about how much we are satisfied with what we did in this sprint and how much time each team member has to implement the functionalities and UI that we need for next sprint( sprint  
