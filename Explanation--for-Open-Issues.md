@@ -1,4 +1,4 @@
-## these are issues that are still open in our repository: 
+ ## these are issues that are still open in our repository: 
 
 * FR27 (Optional). Notify user of unavailable post
 * FR26 (Optional). Blocking users from failed login attempts
