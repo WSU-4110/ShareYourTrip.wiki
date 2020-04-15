@@ -8,4 +8,4 @@ From the meeting that we had we decided to complete the tasks that we couldn't f
 * sort the post by date from newest to the oldest one in homepage,search page,and profile page
 
 
-### # * we decided not to have flag and ban a user for our project
+### * we decided not to have flag and ban a user for our project
